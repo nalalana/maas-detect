@@ -1,0 +1,26 @@
+{
+  "T": {
+    "url": "https://target.example.com/v1",
+    "model": "gpt-4.1-mini",
+    "key": "target.key",
+    "input": 2.8,
+    "output": 11.2,
+    "encoding": "o200k_base"
+  },
+  "A": {
+    "url": "https://reference.example.com/v1",
+    "model": "gpt-4.1-mini",
+    "key": "reference.key",
+    "input": 2.8,
+    "output": 11.2,
+    "encoding": "o200k_base"
+  },
+  "B": {
+    "url": "https://candidate.example.com/v1",
+    "model": "gpt-4.1-nano",
+    "key": "candidate.key",
+    "input": 0.7,
+    "output": 2.8,
+    "encoding": "o200k_base"
+  }
+}

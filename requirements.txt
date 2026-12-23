@@ -1,0 +1,9 @@
+requests==2.34.2
+cryptography==51.0.1
+numpy==2.4.6
+scipy==1.17.1
+httpx==0.29.0
+zstandard==0.26.0
+tiktoken==0.14.0
+tokenizers==0.23.3
+pytest==9.2.0
